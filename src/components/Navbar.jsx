@@ -235,11 +235,11 @@ const ModernNavbar = () => {
         </div>
 
      {isMenuOpen && (
-  <div className="fixed inset-0 z-[999] bg-white flex justify-end">
+  <div className="fixed inset-0 z-99 bg-white flex justify-end">
     {/* Sidebar Panel */}
     <div
       ref={panelRef}
-      className="h-full px-6  py-5 flex flex-col w-[75vw] bg-red-400 max-w-sm shadow-2xl border-l-4 border-[#00B4D8]"
+      className=" h-[100vh] px-6  py-5 flex flex-col w-[75vw] bg-white  max-w-sm shadow-2xl border-l-4 border-[#00B4D8]"
      
     >
       {/* Header */}
@@ -348,10 +348,7 @@ const ModernNavbar = () => {
     {/* Overlay */}
     <div
       className="flex-1"
-      style={{
-        background: "rgba(0,0,0,0.45)",
-        backdropFilter: "blur(6px)",
-      }}
+     
       onClick={() => setIsMenuOpen(false)}
     />
   </div>
